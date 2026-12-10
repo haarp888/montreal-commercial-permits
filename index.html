@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+  <title>Travaux commerciaux à Montréal · Permis du 3 au 4 décembre 2026</title>
+  <style>
+    :root { color-scheme: light; --ink:#182c38; --muted:#415867; --blue:#174f6a; --border:#afc3ca; --paper:#fff; --wash:#eef4f6;
+      font: 100%/1.5 "Avenir Next", Avenir, "Segoe UI", system-ui, sans-serif; color:var(--ink); background:var(--paper); }
+    * { box-sizing:border-box }
+    body { margin:0 }
+    main, header, footer { width:min(100% - 2.25rem, 62rem); margin-inline:auto }
+    h1, h2, p, ul { margin:0 }
+    h1, .record h3 { text-wrap:balance }
+    h1 { font-family:"Iowan Old Style", Georgia, serif; font-size:clamp(2.25rem,7vw,4.7rem); line-height:1.02; font-weight:500; letter-spacing:-.045em; max-width:16ch }
+    h2 { font-size:1.12rem; line-height:1.3 }
+    a { color:var(--blue); text-underline-offset:.18em; text-decoration-thickness:.08em }
+    a:hover { text-decoration-thickness:.14em }
+    :focus-visible, .language input:focus-visible + label { outline:3px solid #a13d00; outline-offset:3px }
+    .skip { position:absolute; left:1rem; top:-10rem; z-index:5; padding:.65rem 1rem; background:#fff }
+    .skip:focus { top:.5rem }
+    .en { display:none }
+    body:has(#lang-en:checked) .en { display:revert }
+    body:has(#lang-en:checked) .fr { display:none }
+    .assistive, .language input { position:absolute; height:1px; width:1px; padding:0; border:0; overflow:hidden; clip-path:inset(50%); white-space:nowrap }
+    .top { display:flex; justify-content:space-between; align-items:center; gap:1rem; padding:1.15rem 0; border-bottom:1px solid var(--border) }
+    .edition { font-size:.86rem; font-weight:650; color:var(--muted) }
+    fieldset { margin:0; padding:0; border:0; min-width:0 }
+    .language { display:flex; padding:3px; border:1px solid var(--border); border-radius:.65rem; background:var(--wash); flex:none }
+    .language label { cursor:pointer; display:inline-flex; min-height:44px; align-items:center; padding:0 .84rem; color:var(--muted); border-radius:.43rem; font-weight:600; font-size:.9rem }
+    .language input:checked + label { background:var(--blue); color:white }
+    .mast { padding:clamp(1.75rem,5vw,3.3rem) 0 1.6rem }
+    .intro { margin-top:1rem; max-width:64ch; color:var(--muted); font-size:1.03rem }
+    .tools { display:none; background:var(--wash); padding:1rem; border:1px solid var(--border); border-radius:.65rem; gap:.85rem; align-items:end }
+    .enhanced .tools { display:grid; grid-template-columns:minmax(10rem,1.2fr) minmax(10rem,1fr) auto }
+    .tools label { display:block; font-size:.9rem; font-weight:650; margin-bottom:.25rem }
+    input[type=search], select, button { font:inherit; font-size:1rem; min-height:44px; color:var(--ink); border:1px solid #728996; border-radius:.35rem; padding:.45rem .6rem; background:#fff; max-width:100% }
+    input[type=search], select { width:100% }
+    button { cursor:pointer; padding-inline:1rem; color:var(--blue); font-weight:650 }
+    button:active { background:var(--wash) }
+    .results-head { display:flex; align-items:center; justify-content:space-between; gap:1rem; margin:1.6rem 0 .35rem; min-height:44px }
+    .print { display:none; border:0; background:transparent; text-decoration:underline; text-underline-offset:.18em; padding-inline:.3rem }
+    .enhanced .print { display:inline-block }
+    .records { list-style:none; padding:0 }
+    .record { display:grid; grid-template-columns:minmax(11rem,.95fr) minmax(14rem,1.6fr) minmax(8rem,auto); align-items:baseline; column-gap:1rem; padding:.95rem 0; border-top:1px solid var(--border); }
+    .record[hidden], [hidden] { display:none !important }
+    .record h3 { font-size:1.12rem; font-weight:680; line-height:1.35; margin:0 0 .22rem }
+    .place, .date { color:var(--muted); font-size:.85rem; line-height:1.45 }
+    .date { display:block }
+    .id { font-size:.84rem; font-variant-numeric:tabular-nums; white-space:nowrap; }
+    .none { padding:1rem 0 }
+    .reading { background:var(--wash); border-left:4px solid var(--blue); padding:.85rem 1rem; margin:1.2rem 0 }
+    .reading p { max-width:82ch; margin-top:.24rem }
+    footer { color:var(--muted); font-size:.83rem; padding:.25rem 0 2rem }
+    footer p { max-width:94ch }
+    @media (max-width:720px) {
+      .enhanced .tools { grid-template-columns:minmax(0,1fr) minmax(0,1fr) }
+      .tools button { justify-self:start; grid-column:1 / -1 }
+      .record { grid-template-columns:minmax(0,1fr) auto; row-gap:.15rem }
+      .description { grid-column:1 / -1; grid-row:2 }
+      .reference { grid-column:2; grid-row:1; text-align:right }
+    }
+    @media (max-width:490px) {
+      main, header, footer { width:calc(100% - 2rem) }
+      .top { align-items:start; flex-wrap:wrap }
+      .enhanced .tools { grid-template-columns:minmax(0,1fr) }
+      .record { display:block; }
+      .description { margin:.4rem 0 }
+      .reference { display:flex; align-items:baseline; text-align:left; flex-wrap:wrap; gap:.25rem .9rem }
+      .id { padding-block:.4rem }
+      .language label { padding-inline:.65rem }
+    }
+    @media (forced-colors:active) { .language input:checked + label { outline:2px solid SelectedItem; outline-offset:-3px } }
+    @page { margin:15mm }
+    @media print {
+      :root { font-size:10.5pt; background:white; color:black }
+      main,header,footer { width:100% }
+      .skip,.language,.enhanced .tools,.enhanced .print,.noscript { display:none !important }
+      .top { padding:0 0 6pt }
+      .mast { padding:12pt 0 5pt }
+      h1 { max-width:none; font-size:28pt }
+      .intro { font-size:10pt; margin-top:5pt; max-width:none }
+      .results-head { min-height:0; margin:10pt 0 5pt }
+      .record { display:grid; grid-template-columns:30% minmax(0,1fr) 25%; gap:8pt; padding:7pt 0; break-inside:avoid }
+      .record h3 { font-size:11pt }
+      .description,.reference { grid-column:auto; grid-row:auto; display:block; margin:0; text-align:left }
+      .date,.id,.place { font-size:9pt }
+      .id { padding:0 }
+      .reading { margin:7pt 0; padding:5pt 8pt; break-inside:avoid }
+      footer { padding:4pt 0 0; font-size:8.5pt }
+      a { color:inherit }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#records"><span class="fr">Aller aux permis</span><span class="en" lang="en">Skip to permits</span></a>
+  <header>
+    <div class="top">
+      <p class="edition"><span class="fr" lang="fr">Données au 10 décembre 2026</span><span class="en" lang="en">Snapshot as of December 10, 2026</span></p>
+      <fieldset class="language">
+        <legend class="assistive"><span class="fr" lang="fr">Langue de la page</span><span class="en" lang="en">Page language</span></legend>
+        <input type="radio" id="lang-fr" name="language" value="fr" checked><label lang="fr" for="lang-fr">Français</label>
+        <input type="radio" id="lang-en" name="language" value="en"><label lang="en" for="lang-en">English</label>
+      </fieldset>
+    </div>
+    <div class="mast">
+      <h1><span class="fr" lang="fr">Travaux commerciaux à Montréal</span><span class="en" lang="en">Commercial renovations in Montréal</span></h1>
+      <p class="intro"><span class="fr" lang="fr">Cinq permis délivrés les 3 et 4 décembre 2026 pour des travaux dans des commerces et des hôtels de trois arrondissements.</span><span class="en" lang="en">Five permits issued on December 3 and 4, 2026, for work in commercial spaces and hotels across three boroughs.</span></p>
+    </div>
+  </header>
+  <main>
+    <form class="tools" role="search" aria-labelledby="filter-name">
+      <span class="assistive" id="filter-name"><span class="fr" lang="fr">Filtrer les permis</span><span class="en" lang="en">Filter permits</span></span>
+      <div>
+        <label for="search"><span class="fr" lang="fr">Nom, adresse ou numéro de permis</span><span class="en" lang="en">Name, address or permit number</span></label>
+        <input type="search" id="search" autocomplete="off" spellcheck="false">
+      </div>
+      <div>
+        <label for="borough"><span class="fr" lang="fr">Arrondissement</span><span class="en" lang="en">Borough</span></label>
+        <select id="borough">
+          <option value="">Tous les arrondissements</option>
+          <option value="cdn">Côte-des-Neiges–Notre-Dame-de-Grâce</option>
+          <option value="lasalle">LaSalle</option>
+          <option value="vm">Ville-Marie</option>
+        </select>
+      </div>
+      <button type="reset"><span class="fr" lang="fr">Effacer les filtres</span><span class="en" lang="en">Clear filters</span></button>
+    </form>
+    <noscript><p class="noscript"><span class="fr" lang="fr">Les cinq permis sont affichés. Vous pouvez utiliser la recherche de votre navigateur.</span><span class="en" lang="en">All five permits are shown. You can use your browser’s Find command.</span></p></noscript>
+    <section id="records" tabindex="-1" aria-labelledby="result-title">
+      <div class="results-head">
+        <h2 id="result-title" aria-live="polite" aria-atomic="true"><span class="fr" lang="fr">5 permis</span><span class="en" lang="en">5 permits</span></h2>
+        <button class="print" type="button" id="print"><span class="fr" lang="fr">Imprimer la sélection</span><span class="en" lang="en">Print selection</span></button>
+      </div>
+      <ul class="records">
+        <!-- Verified against Ville de Montréal's date_emission and nature_travaux fields. Titles and descriptions are editorial summaries. -->
+        <li class="record" data-borough="cdn">
+          <div>
+            <h3><span class="fr" lang="fr">Salle de montre Chevrolet</span> <span class="en" lang="en">Chevrolet showroom</span></h3>
+            <p class="place"><span lang="fr">4000, rue Jean-Talon Ouest<br>Côte-des-Neiges–Notre-Dame-de-Grâce</span></p>
+          </div>
+          <p class="description"><span class="fr" lang="fr">Réaménagement d’une partie du rez-de-chaussée, dont la salle de montre et les bureaux de vente.</span> <span class="en" lang="en">Remodelling part of the ground floor, including the showroom and sales offices.</span></p>
+          <div class="reference">
+            <time class="date" datetime="2026-12-04"><span class="fr" lang="fr">4 décembre 2026</span> <span class="en" lang="en">December 4, 2026</span></time>
+            <a class="id" href="https://donnees.montreal.ca/api/3/action/datastore_search?resource_id=5232a72d-235a-48eb-ae20-bb9d501300ad&amp;q=3002007363&amp;limit=4"><span class="fr" lang="fr">Permis</span> <span class="en" lang="en">Permit</span> 3002007363</a>
+          </div>
+        </li>
+        <li class="record" data-borough="vm">
+          <div>
+            <h3>Poké Bowl United</h3>
+            <p class="place"><span lang="fr">1213, rue Crescent<br>Ville-Marie</span></p>
+          </div>
+          <p class="description"><span class="fr" lang="fr">Aménagement d’un local d’environ 175 m² au rez-de-chaussée pour un restaurant.</span> <span class="en" lang="en">Fitting out approximately 175 m² of ground-floor space for a restaurant.</span></p>
+          <div class="reference">
+            <time class="date" datetime="2026-12-03"><span class="fr" lang="fr">3 décembre 2026</span> <span class="en" lang="en">December 3, 2026</span></time>
+            <a class="id" href="https://donnees.montreal.ca/api/3/action/datastore_search?resource_id=5232a72d-235a-48eb-ae20-bb9d501300ad&amp;q=3002006762&amp;limit=4"><span class="fr" lang="fr">Permis</span> <span class="en" lang="en">Permit</span> 3002006762</a>
+          </div>
+        </li>
+        <li class="record" data-borough="vm">
+          <div>
+            <h3>Hôtel Zéro 1</h3>
+            <p class="place"><span lang="fr">1, boulevard René-Lévesque Est<br>Ville-Marie</span></p>
+          </div>
+          <p class="description"><span class="fr" lang="fr">Aménagement de quatre chambres supplémentaires aux troisième et quatrième étages, pour un total prévu de 175 chambres.</span> <span class="en" lang="en">Adding four rooms on the third and fourth floors, bringing the planned total to 175 rooms.</span></p>
+          <div class="reference">
+            <time class="date" datetime="2026-12-03"><span class="fr" lang="fr">3 décembre 2026</span> <span class="en" lang="en">December 3, 2026</span></time>
+            <a class="id" href="https://donnees.montreal.ca/api/3/action/datastore_search?resource_id=5232a72d-235a-48eb-ae20-bb9d501300ad&amp;q=3002006362&amp;limit=4"><span class="fr" lang="fr">Permis</span> <span class="en" lang="en">Permit</span> 3002006362</a>
+          </div>
+        </li>
+        <li class="record" data-borough="lasalle">
+          <div>
+            <h3>Super C</h3>
+            <p class="place"><span lang="fr">7067, boulevard Newman<br>LaSalle</span></p>
+          </div>
+          <p class="description"><span class="fr" lang="fr">Aménagement intérieur du local commercial de Super C.</span> <span class="en" lang="en">Fitting out the interior of the Super C retail space.</span></p>
+          <div class="reference">
+            <time class="date" datetime="2026-12-03"><span class="fr" lang="fr">3 décembre 2026</span> <span class="en" lang="en">December 3, 2026</span></time>
+            <a class="id" href="https://donnees.montreal.ca/api/3/action/datastore_search?resource_id=5232a72d-235a-48eb-ae20-bb9d501300ad&amp;q=3002006482&amp;limit=4"><span class="fr" lang="fr">Permis</span> <span class="en" lang="en">Permit</span> 3002006482</a>
+          </div>
+        </li>
+        <li class="record" data-borough="vm">
+          <div>
+            <h3>Le Ralf Hotel</h3>
+            <p class="place"><span lang="fr">164, rue Notre-Dame Est<br>Ville-Marie</span></p>
+          </div>
+          <p class="description"><span class="fr" lang="fr">Aménagement d’un restaurant-bar d’environ 76 m² au rez-de-chaussée et d’un local à déchets au sous-sol. Réaménagement de dix suites du deuxième au quatrième étage.</span> <span class="en" lang="en">Fitting out a restaurant-bar of about 76 m² on the ground floor and a waste room in the basement. Remodelling ten suites on floors two through four.</span></p>
+          <div class="reference">
+            <time class="date" datetime="2026-12-03"><span class="fr" lang="fr">3 décembre 2026</span> <span class="en" lang="en">December 3, 2026</span></time>
+            <a class="id" href="https://donnees.montreal.ca/api/3/action/datastore_search?resource_id=5232a72d-235a-48eb-ae20-bb9d501300ad&amp;q=3002006282&amp;limit=4"><span class="fr" lang="fr">Permis</span> <span class="en" lang="en">Permit</span> 3002006282</a>
+          </div>
+        </li>
+      </ul>
+      <p class="none" id="empty" hidden><span class="fr" lang="fr">Aucun permis ne correspond aux filtres. Essayez une autre adresse ou effacez les filtres.</span><span class="en" lang="en">No permits match these filters. Try another address or clear the filters.</span></p>
+    </section>
+    <aside class="reading" aria-labelledby="limits-title">
+      <h2 id="limits-title"><span class="fr" lang="fr">Comment lire un permis</span><span class="en" lang="en">What a permit tells you</span></h2>
+      <p><span class="fr" lang="fr">La date indique quand la Ville a délivré le permis. Le permis décrit les travaux autorisés. Il ne confirme ni leur début ou leur achèvement, ni une date de livraison, ni un appel d’offres ou un contrat disponible.</span><span class="en" lang="en">The date is when the City issued the permit. The permit describes authorized work. It does not confirm that work has started or finished, a handover date, a call for bids or an available contract.</span></p>
+    </aside>
+  </main>
+  <footer>
+    <p class="fr" lang="fr">Source des données&nbsp;: Ville de Montréal, Arrondissements, <a href="https://www.donneesquebec.ca/recherche/dataset/vmtl-permis-construction">Permis de construction, transformation et démolition</a>, sous licence <a rel="license" href="https://creativecommons.org/licenses/by/4.0/deed.fr">CC BY 4.0</a>. Sélection, résumés et traductions par Bold Mindset. Extrait figé au 10 décembre 2026.</p>
+    <p class="en" lang="en">Data from Ville de Montréal, Arrondissements, <a href="https://www.donneesquebec.ca/recherche/dataset/vmtl-permis-construction"><span lang="fr">Permis de construction, transformation et démolition</span></a>, licensed under <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Bold Mindset selected, summarized and translated these records. Snapshot frozen on December 10, 2026.</p>
+  </footer>
+  <script>
+    const form = document.querySelector('.tools');
+    const search = document.querySelector('#search');
+    const borough = document.querySelector('#borough');
+    const rows = Array.from(document.querySelectorAll('.record'));
+    const counts = document.querySelector('#result-title');
+    const empty = document.querySelector('#empty');
+    const normalize = value => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+    const index = rows.map(row => normalize(row.textContent));
+    function update() {
+      const language = document.querySelector('input[name=language]:checked').value;
+      document.documentElement.lang = language === 'fr' ? 'fr-CA' : 'en-CA';
+      document.title = language === 'fr' ? 'Travaux commerciaux à Montréal · Permis du 3 au 4 décembre 2026' : 'Commercial renovations in Montréal · Permits issued December 3–4, 2026';
+      borough.options[0].textContent = language === 'fr' ? 'Tous les arrondissements' : 'All boroughs';
+      const terms = normalize(search.value).split(' ').filter(Boolean);
+      let matches = 0;
+      rows.forEach((row, i) => {
+        row.hidden = (borough.value !== '' && borough.value !== row.dataset.borough) || !terms.every(term => index[i].includes(term));
+        if (!row.hidden) matches++;
+      });
+      counts.querySelector('.fr').textContent = matches + ' permis';
+      counts.querySelector('.en').textContent = matches + (matches === 1 ? ' permit' : ' permits');
+      empty.hidden = matches !== 0;
+    }
+    document.querySelectorAll('input[name=language]').forEach(input => input.addEventListener('change', update));
+    search.addEventListener('input', update);
+    borough.addEventListener('change', update);
+    form.addEventListener('submit', event => event.preventDefault());
+    form.addEventListener('reset', event => {
+      event.preventDefault();
+      search.value = '';
+      borough.value = '';
+      update();
+      search.focus();
+    });
+    document.querySelector('#print').addEventListener('click', () => window.print());
+    update();
+    document.documentElement.classList.add('enhanced');
+  </script>
+</body>
+</html>
