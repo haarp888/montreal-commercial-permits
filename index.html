@@ -55,6 +55,8 @@
     .reading p { max-width:82ch; margin-top:.24rem }
     footer { color:var(--muted); font-size:.83rem; padding:.25rem 0 2rem }
     footer p { max-width:94ch }
+    .feedback { margin-top:1rem; border-top:1px solid var(--border); padding-top:.55rem; font-size:.9rem }
+    .feedback a { display:inline-flex; min-height:44px; align-items:center; font-weight:650; margin-right:.3rem }
     @media (max-width:720px) {
       .enhanced .tools { grid-template-columns:minmax(0,1fr) minmax(0,1fr) }
       .tools button { justify-self:start; grid-column:1 / -1 }
@@ -77,7 +79,7 @@
     @media print {
       :root { font-size:10.5pt; background:white; color:black }
       main,header,footer { width:100% }
-      .skip,.language,.enhanced .tools,.enhanced .print,.noscript { display:none !important }
+      .skip,.language,.enhanced .tools,.enhanced .print,.noscript,.feedback { display:none !important }
       .top { padding:0 0 6pt }
       .mast { padding:12pt 0 5pt }
       h1 { max-width:none; font-size:28pt }
@@ -202,6 +204,10 @@
   <footer>
     <p class="fr" lang="fr">Source des données&nbsp;: Ville de Montréal, Arrondissements, <a href="https://www.donneesquebec.ca/recherche/dataset/vmtl-permis-construction">Permis de construction, transformation et démolition</a>, sous licence <a rel="license" href="https://creativecommons.org/licenses/by/4.0/deed.fr">CC BY 4.0</a>. Sélection, résumés et traductions par Bold Mindset. Extrait figé au 10 décembre 2026.</p>
     <p class="en" lang="en">Data from Ville de Montréal, Arrondissements, <a href="https://www.donneesquebec.ca/recherche/dataset/vmtl-permis-construction"><span lang="fr">Permis de construction, transformation et démolition</span></a>, licensed under <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Bold Mindset selected, summarized and translated these records. Snapshot frozen on December 10, 2026.</p>
+    <div class="feedback">
+      <p class="fr" lang="fr"><a href="mailto:hello@boldmindset.co?subject=Avis%20sur%20les%20permis%20de%20Montr%C3%A9al%20%E2%80%93%20extrait%20du%2010%20d%C3%A9cembre%202026&amp;body=Quels%20arrondissements%20correspondent%20%C3%A0%20votre%20secteur%20d%E2%80%99activit%C3%A9%20%3F%0D%0A%0D%0A%C3%80%20la%20date%20de%20cet%20extrait%2C%20%C3%A9tait-il%20encore%20temps%20de%20vous%20renseigner%20sur%20le%20nettoyage%20avant%20la%20remise%20des%20cl%C3%A9s%20%3F%0D%0A%0D%0AUn%20prochain%20extrait%20vous%20serait-il%20utile%20%3F%0D%0A">Donner mon avis par courriel</a> Ouvre un brouillon que vous pouvez modifier avant de l’envoyer.</p>
+      <p class="en" lang="en"><a href="mailto:hello@boldmindset.co?subject=Montr%C3%A9al%20permit%20feedback%20%E2%80%93%20December%2010%2C%202026%20sample&amp;body=Which%20boroughs%20fall%20within%20your%20service%20area%3F%0D%0A%0D%0AWas%20the%20timing%20of%20this%20sample%20useful%20for%20asking%20about%20cleaning%20work%20before%20handover%3F%0D%0A%0D%0AWould%20another%20issue%20be%20useful%3F%0D%0A">Share feedback by email</a> Opens a draft you can edit before sending.</p>
+    </div>
   </footer>
   <script>
     const form = document.querySelector('.tools');
